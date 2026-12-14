@@ -1,0 +1,56 @@
+{
+  "source": "S7E terminal summary supplied 2026-12-14; not raw-record verification",
+  "N": 64,
+  "d": 32,
+  "direct_cost": 0.4284929156237922,
+  "direct_variance": [
+    0.000244140625,
+    0.0
+  ],
+  "cases": {
+    "one_view": {
+      "cost_ratio": 0.2550295300200556,
+      "joint_residual_ratio": 1.757936507936508,
+      "feasible_count": 1081,
+      "retrospective_minimum": {
+        "n": 26,
+        "m": 25,
+        "cost": 13.55355990969474,
+        "joint_relative_variance": 1.6346275946275948,
+        "loss_variance": 6.0096153846153795e-06,
+        "ratio_threshold_10pct": -5.703125000000006
+      },
+      "maximum_threshold": {
+        "n": 54,
+        "m": 18,
+        "cost": 13.613903213205049,
+        "joint_relative_variance": 4.352145796590241,
+        "loss_variance": 0.00014467592592592592,
+        "ratio_threshold_10pct": 0.30156250000000007
+      },
+      "passes_joint_and_loss_gate": 0
+    },
+    "four_view": {
+      "cost_ratio": 1.0126431642504117,
+      "joint_residual_ratio": 1.1664186507936507,
+      "feasible_count": 225,
+      "retrospective_minimum": {
+        "n": 16,
+        "m": 15,
+        "cost": 13.369960485335469,
+        "joint_relative_variance": 3.3110449735449734,
+        "loss_variance": 3.875248015873015e-06,
+        "ratio_threshold_10pct": -7.875000000000002
+      },
+      "maximum_threshold": {
+        "n": 30,
+        "m": 1,
+        "cost": 13.44580557370864,
+        "joint_relative_variance": 73.2957671957672,
+        "loss_variance": 0.0008990575396825396,
+        "ratio_threshold_10pct": -0.0037715517241379303
+      },
+      "passes_joint_and_loss_gate": 0
+    }
+  }
+}

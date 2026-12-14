@@ -1,0 +1,15 @@
+# Proposed decision specification
+## A cost-matched test of update verification
+> **Draft for owner and coordinator review. No execution authorized.** The values below are assumptions that make the proposed test falsifiable. Freeze or replace them before collecting outcomes.
+
+**Product.** A deterministic, solver-verified short answer without options. Commit the question generators, difficulty mix, solver, two independently checked implementations for disputed keys, output grammar, generation cap and decoding settings. Fix ordinary format errors, refusal and truncation as deployment failures. Quarantine defective references under a frozen rule and publish bounds. Separate the source group, update recipe, target and random seed across development and confirmation.
+
+**Candidate.** For each paired four-option layout use strict unique legal argmax after mapping back to content. Report ties separately. Use the four-view orthogonal schedule on page 9, with independently seeded initial content and label maps. For both net change D and gross loss L set f to half the per-item mean MCQ outcome across the four views. Estimate each endpoint by mean(f on n) plus mean(Y − f on m randomly nested gold items). Freeze the integer allocation before scoring held-out outcomes. Use the same evidence budget and proxy shrinkage rule across schedules.
+
+**Comparators.** Choose one strongest rival by development error from direct solver, one random view, tied cyclic four and Williams four, adding other eligible controls from page 15 before freeze. Compare every eligible method descriptively. Use complete paired timing inclusive of setup, retries, tuning and generation. An unaffordable method cannot be the winner. Compare with direct gold even if a different rival wins development.
+
+**Screen.** In six independent update panels test the exact finite-panel variance criterion on page 12. Six wins advance the method. Mixed outcomes are inconclusive. If every eligible proxy allocation is dominated on all six panels, stop this version. Treat zero-event panels as uninformative and retain them. Do not top up the series after inspecting outcomes.
+
+**Decision challenge.** Use 12 new independent two-update blocks. Set illustrative g = 0.02 and r = 0.05. Nominate the candidate with the larger minimum of estimated D minus g and r minus estimated L. Break exact ties with a committed fair coin shared across methods. Apply the same rule to the rival. Use independently generated paired gold items for reference classification, simultaneous bounds over all reference decisions and adverse handling of indeterminate cases. Apply the directional test on page 13. No candidate is deployed.
+
+**Before freeze.** Record the target-update population, generator and checkpoint digests, transaction scope, seeds, hardware cap, allocations, reference size, numerical tolerances and independent custody. If reference precision is unaffordable, drop the release claim. Preserve all no-effects, invalidations and failed attempts.

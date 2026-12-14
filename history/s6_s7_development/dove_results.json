@@ -1,0 +1,215 @@
+{
+  "source_sha256": "2a0157435d31f9fc8c0b144a1e026e2a895f83296da439a6eceb9f1eb3f08c01",
+  "scope": "Retrospective distinct-model comparison, fixed finite grid, equal paired view counts; not gold answers, token-cost matching or unseen weight intervention evidence.",
+  "sampling": "Questions uniformly without replacement; independent uniform layout draws with replacement, shared across states within each view.",
+  "endpoints": {
+    "mmlu.professional_law.parquet": {
+      "net": {
+        "mean": -0.03135007849293563,
+        "between_question_variance": 0.06114343294054738,
+        "mean_within_question_variance": 0.2762664403200398,
+        "full_panel_shared_layout_variance": 0.007924184614070238,
+        "full_panel_independent_layout_variance": 0.0027626644032003977,
+        "allocations": [
+          {
+            "questions": 100,
+            "views_per_question": 1,
+            "total_views": 100,
+            "variance": 0.0027626644032003977,
+            "relative_variance": 1.0
+          },
+          {
+            "questions": 50,
+            "views_per_question": 2,
+            "total_views": 100,
+            "variance": 0.0033740987326058717,
+            "relative_variance": 1.221320522571312
+          },
+          {
+            "questions": 25,
+            "views_per_question": 4,
+            "total_views": 100,
+            "variance": 0.0045969673914168195,
+            "relative_variance": 1.663961567713936
+          },
+          {
+            "questions": 20,
+            "views_per_question": 5,
+            "total_views": 100,
+            "variance": 0.005208401720822293,
+            "relative_variance": 1.885282090285248
+          },
+          {
+            "questions": 10,
+            "views_per_question": 10,
+            "total_views": 100,
+            "variance": 0.008265573367849662,
+            "relative_variance": 2.991884703141808
+          },
+          {
+            "questions": 5,
+            "views_per_question": 20,
+            "total_views": 100,
+            "variance": 0.0143799166619044,
+            "relative_variance": 5.205089928854928
+          }
+        ]
+      },
+      "gross_loss": {
+        "mean": 0.18456567242281527,
+        "between_question_variance": 0.022014778743305315,
+        "mean_within_question_variance": 0.12870655403005704,
+        "full_panel_shared_layout_variance": 0.0028232938294667385,
+        "full_panel_independent_layout_variance": 0.0012870655403005703,
+        "allocations": [
+          {
+            "questions": 100,
+            "views_per_question": 1,
+            "total_views": 100,
+            "variance": 0.0012870655403005703,
+            "relative_variance": 1.0
+          },
+          {
+            "questions": 50,
+            "views_per_question": 2,
+            "total_views": 100,
+            "variance": 0.0015072133277336235,
+            "relative_variance": 1.1710462913812778
+          },
+          {
+            "questions": 25,
+            "views_per_question": 4,
+            "total_views": 100,
+            "variance": 0.00194750890259973,
+            "relative_variance": 1.5131388741438336
+          },
+          {
+            "questions": 20,
+            "views_per_question": 5,
+            "total_views": 100,
+            "variance": 0.002167656690032783,
+            "relative_variance": 1.6841851655251114
+          },
+          {
+            "questions": 10,
+            "views_per_question": 10,
+            "total_views": 100,
+            "variance": 0.003268395627198049,
+            "relative_variance": 2.5394166224315007
+          },
+          {
+            "questions": 5,
+            "views_per_question": 20,
+            "total_views": 100,
+            "variance": 0.00546987350152858,
+            "relative_variance": 4.249879536244279
+          }
+        ]
+      }
+    },
+    "mmlu.high_school_chemistry.parquet": {
+      "net": {
+        "mean": -0.031104133961276818,
+        "between_question_variance": 0.052889311480923955,
+        "mean_within_question_variance": 0.3183727947565131,
+        "full_panel_shared_layout_variance": 0.008950376911220151,
+        "full_panel_independent_layout_variance": 0.003183727947565131,
+        "allocations": [
+          {
+            "questions": 100,
+            "views_per_question": 1,
+            "total_views": 100,
+            "variance": 0.003183727947565131,
+            "relative_variance": 1.0
+          },
+          {
+            "questions": 50,
+            "views_per_question": 2,
+            "total_views": 100,
+            "variance": 0.0037126210623743706,
+            "relative_variance": 1.1661238408305992
+          },
+          {
+            "questions": 25,
+            "views_per_question": 4,
+            "total_views": 100,
+            "variance": 0.004770407291992849,
+            "relative_variance": 1.498371522491797
+          },
+          {
+            "questions": 20,
+            "views_per_question": 5,
+            "total_views": 100,
+            "variance": 0.005299300406802089,
+            "relative_variance": 1.6644953633223962
+          },
+          {
+            "questions": 10,
+            "views_per_question": 10,
+            "total_views": 100,
+            "variance": 0.007943765980848288,
+            "relative_variance": 2.4951145674753916
+          },
+          {
+            "questions": 5,
+            "views_per_question": 20,
+            "total_views": 100,
+            "variance": 0.013232697128940683,
+            "relative_variance": 4.156352975781382
+          }
+        ]
+      },
+      "gross_loss": {
+        "mean": 0.20140240711669283,
+        "between_question_variance": 0.02154812939891806,
+        "mean_within_question_variance": 0.13950682941936587,
+        "full_panel_shared_layout_variance": 0.0025019579010608396,
+        "full_panel_independent_layout_variance": 0.0013950682941936588,
+        "allocations": [
+          {
+            "questions": 100,
+            "views_per_question": 1,
+            "total_views": 100,
+            "variance": 0.0013950682941936588,
+            "relative_variance": 1.0
+          },
+          {
+            "questions": 50,
+            "views_per_question": 2,
+            "total_views": 100,
+            "variance": 0.0016105495881828394,
+            "relative_variance": 1.1544593156378251
+          },
+          {
+            "questions": 25,
+            "views_per_question": 4,
+            "total_views": 100,
+            "variance": 0.0020415121761612007,
+            "relative_variance": 1.4633779469134756
+          },
+          {
+            "questions": 20,
+            "views_per_question": 5,
+            "total_views": 100,
+            "variance": 0.002256993470150381,
+            "relative_variance": 1.6178372625513002
+          },
+          {
+            "questions": 10,
+            "views_per_question": 10,
+            "total_views": 100,
+            "variance": 0.0033343999400962847,
+            "relative_variance": 2.3901338407404262
+          },
+          {
+            "questions": 5,
+            "views_per_question": 20,
+            "total_views": 100,
+            "variance": 0.00548921287998809,
+            "relative_variance": 3.934726997118677
+          }
+        ]
+      }
+    }
+  }
+}

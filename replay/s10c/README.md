@@ -1,0 +1,2 @@
+# Reproduce S10C
+Use Python 3.10+ standard library. Run `python verify.py PATH_TO_Paper1-S9C-Evidence-20261214-140944.zip results_new.json` and `python minimax.py minimax_new.json`. Do not run with -O (assertions used as checks). No GPU or model inference. Original input is not duplicated. THEORY.md describes proofs, scoped extensions, known limitations and novelty risks. The minimax examples are synthetic. The DataDecide replay is exploratory. SHA256SUMS.txt hashes all package contents except itself.

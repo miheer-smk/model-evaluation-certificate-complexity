@@ -1,0 +1,419 @@
+{
+  "checkpoint_task_files": 24,
+  "matched_checkpoint_rows": 53304,
+  "all_have_consistent_length_convention": true,
+  "held_out_outcome_statistics_calculated": false,
+  "common_prediction_subsets_verified": true,
+  "exact_option_text_identity_verified": false,
+  "protocol_status": "DRAFT",
+  "reports": [
+    {
+      "size": "150M",
+      "seed": 2,
+      "step": 18750,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 2,
+      "step": 37500,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 14,
+      "step": 18750,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 14,
+      "step": 37500,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 15,
+      "step": 18750,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 15,
+      "step": 37500,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 2,
+      "step": 13750,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 2,
+      "step": 27500,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 14,
+      "step": 13750,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 14,
+      "step": 27500,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 15,
+      "step": 13750,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 15,
+      "step": 27500,
+      "task": "arc_challenge",
+      "matched_documents": 1172,
+      "request_documents": 2344,
+      "unused_request_documents": 1172,
+      "prediction_subset_sha256": "2d36f8958c97dfe4fb2b44abdf37491aa0748cc0670fbd1cc9c7173f1403f54d",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 2,
+      "step": 18750,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 2,
+      "step": 37500,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 14,
+      "step": 18750,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 14,
+      "step": 37500,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 15,
+      "step": 18750,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "150M",
+      "seed": 15,
+      "step": 37500,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 2,
+      "step": 13750,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 2,
+      "step": 27500,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 14,
+      "step": 13750,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 14,
+      "step": 27500,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 15,
+      "step": 13750,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    },
+    {
+      "size": "750M",
+      "seed": 15,
+      "step": 27500,
+      "task": "boolq",
+      "matched_documents": 3270,
+      "request_documents": 3270,
+      "unused_request_documents": 0,
+      "prediction_subset_sha256": "340a2ca22f0fb8837be74b554154471d657d42b30b3f3ac3da9cd23123629212",
+      "common_subset_verified": true,
+      "reference_labels_match": true,
+      "option_counts_match": true,
+      "consistent_length_conventions": [
+        "continuation"
+      ],
+      "prediction_outcomes_analyzed": 0
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "all_bits_pivotal_witness": null,
+    "sizes": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "costs": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "coefficient": [
+      "21/20",
+      "21/20"
+    ],
+    "full_cost": 8,
+    "two_sided_worst_case": 0,
+    "excludable_worst_case": null,
+    "count_vectors": 81,
+    "excludable_count_vectors": 0,
+    "states": 1
+  },
+  {
+    "all_bits_pivotal_witness": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "sizes": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "costs": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "coefficient": [
+      "99/100",
+      "99/100"
+    ],
+    "full_cost": 12,
+    "two_sided_worst_case": 12,
+    "excludable_worst_case": 12,
+    "count_vectors": 256,
+    "excludable_count_vectors": 12,
+    "states": 7696
+  },
+  {
+    "all_bits_pivotal_witness": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "sizes": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "costs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "coefficient": [
+      "99/100",
+      "99/100"
+    ],
+    "full_cost": 30,
+    "two_sided_worst_case": 30,
+    "excludable_worst_case": 30,
+    "count_vectors": 256,
+    "excludable_count_vectors": 12,
+    "states": 7696
+  }
+]

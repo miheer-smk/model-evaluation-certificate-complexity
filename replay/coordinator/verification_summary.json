@@ -1,0 +1,42 @@
+{
+  "replays": {
+    "families": {
+      "byte_identical": true,
+      "sha256": "4aa4ef2aad43da3dbe4bc2db00fe36ecc40b4ac51715435e2a85193e8188ead3"
+    },
+    "online": {
+      "byte_identical": true,
+      "sha256": "39be30d222e38b3d921a925e5b5b1e7fd7babb9ffbf16f02141a8342772402ff"
+    },
+    "queues": {
+      "byte_identical": true,
+      "sha256": "02e1015f00d3a534014427905cd25d9379444bebdf63db03fc7e9fa2ec47f847"
+    },
+    "last_cell": {
+      "byte_identical": true,
+      "sha256": "c35d6910e69de5f83d82c8a6f22850ae5f387b0eea1c79ffde81d1437e7678ef"
+    },
+    "audit": {
+      "byte_identical": true,
+      "sha256": "c17aa70487a3062483cf9b71d9b9b5c4ea3f05c7df3e5e24c9e4e36eaa0956db"
+    }
+  },
+  "independent_check": {
+    "small_queue_cases": 174,
+    "excludable_cases": 27,
+    "all_exact_matches": true,
+    "pivotal_polynomials": [
+      "256*t**2 - 414*t + 119",
+      "-92*t**2 - 404*t + 141",
+      "-260*t**2 - 506*t + 207"
+    ],
+    "rate_family_identity": true
+  },
+  "inputs": {
+    "Paper1-S9C-Evidence-20261214-140944.zip": "593c05f353304fd07c27629eb1f3c32192643797bcaafbab0d45a1add877c361",
+    "Paper1-S10C-Theory-Evidence.zip": "76529665cea1bcc0c918b3665a35242ae0c3b8e3fb00558c85f45005d8bada57",
+    "Paper1-S10A-Oracle-Evidence.zip": "6c8dcca73e52b81f3d3d20c2696b848fef86f882f34714fb174c889ab9106826",
+    "Paper1-S10B-Adaptive-Evidence.zip": "045ff0e6d1176dbd77b0f8c55971ee75c9a216c97f5e6125cfcacc105b4bef0d"
+  },
+  "scope": "Replay from archived paired rows; no raw prediction extraction, model inference, novelty priority verification, or prospective deployment study."
+}

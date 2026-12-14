@@ -1,0 +1,13 @@
+[PASS] 00 results_dclm_150M_2_18750_37500_arc_challenge.csv: 0..0 labels
+[PASS] 01 results_dclm_150M_2_18750_37500_boolq.csv: 1017..1018 labels
+[PASS] 02 results_dclm_150M_14_18750_37500_arc_challenge.csv: 0..0 labels
+[PASS] 03 results_dclm_150M_14_18750_37500_boolq.csv: 0..0 labels
+[PASS] 04 results_dclm_150M_15_18750_37500_arc_challenge.csv: 279..280 labels
+[PASS] 05 results_dclm_150M_15_18750_37500_boolq.csv: 1063..1064 labels
+[PASS] 06 results_dclm_750M_2_13750_27500_arc_challenge.csv: 0..0 labels
+[PASS] 07 results_dclm_750M_2_13750_27500_boolq.csv: 1046..1046 labels
+[PASS] 08 results_dclm_750M_14_13750_27500_arc_challenge.csv: 0..0 labels
+[PASS] 09 results_dclm_750M_14_13750_27500_boolq.csv: 906..907 labels
+[PASS] 10 results_dclm_750M_15_13750_27500_arc_challenge.csv: 325..326 labels
+[PASS] 11 results_dclm_750M_15_13750_27500_boolq.csv: 857..858 labels
+[PASS] Exact macro savings interval: 16.753878% .. 16.778293%

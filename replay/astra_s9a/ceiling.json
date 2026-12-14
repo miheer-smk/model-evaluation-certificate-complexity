@@ -1,0 +1,621 @@
+{
+  "minimum": 0.3172,
+  "maximum": 0.336,
+  "median": 0.33116666666666666,
+  "mean": 0.32997758010926304,
+  "impossible_by_half": 36,
+  "panels": {
+    "results_gemma12_gpqa.csv": {
+      "N": 448,
+      "sizes": [
+        [
+          161,
+          160
+        ],
+        [
+          64,
+          63
+        ]
+      ],
+      "max_saved": 149,
+      "max_fraction": 0.3325892857142857,
+      "minimum_revealed": 299,
+      "before_or_at_half_impossible": true
+    },
+    "results_gemma12_gsm8k.csv": {
+      "N": 1319,
+      "sizes": [
+        [
+          331,
+          331
+        ],
+        [
+          329,
+          328
+        ]
+      ],
+      "max_saved": 440,
+      "max_fraction": 0.33358605003790753,
+      "minimum_revealed": 879,
+      "before_or_at_half_impossible": true
+    },
+    "results_gemma12_humaneval.csv": {
+      "N": 164,
+      "sizes": [
+        [
+          49,
+          48
+        ],
+        [
+          34,
+          33
+        ]
+      ],
+      "max_saved": 55,
+      "max_fraction": 0.3353658536585366,
+      "minimum_revealed": 109,
+      "before_or_at_half_impossible": true
+    },
+    "results_gemma12_mathfull.csv": {
+      "N": 5000,
+      "sizes": [
+        [
+          2175,
+          2175
+        ],
+        [
+          325,
+          325
+        ]
+      ],
+      "max_saved": 1622,
+      "max_fraction": 0.3244,
+      "minimum_revealed": 3378,
+      "before_or_at_half_impossible": true
+    },
+    "results_gemma12_mbpp.csv": {
+      "N": 500,
+      "sizes": [
+        [
+          157,
+          157
+        ],
+        [
+          93,
+          93
+        ]
+      ],
+      "max_saved": 165,
+      "max_fraction": 0.33,
+      "minimum_revealed": 335,
+      "before_or_at_half_impossible": true
+    },
+    "results_gemma12_mcq_n3000.csv": {
+      "N": 3000,
+      "sizes": [
+        [
+          1060,
+          1060
+        ],
+        [
+          441,
+          439
+        ]
+      ],
+      "max_saved": 995,
+      "max_fraction": 0.33166666666666667,
+      "minimum_revealed": 2005,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama23_gpqa.csv": {
+      "N": 448,
+      "sizes": [
+        [
+          167,
+          167
+        ],
+        [
+          57,
+          57
+        ]
+      ],
+      "max_saved": 146,
+      "max_fraction": 0.32589285714285715,
+      "minimum_revealed": 302,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama23_gsm8k.csv": {
+      "N": 1319,
+      "sizes": [
+        [
+          470,
+          470
+        ],
+        [
+          190,
+          189
+        ]
+      ],
+      "max_saved": 434,
+      "max_fraction": 0.3290371493555724,
+      "minimum_revealed": 885,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama23_humaneval.csv": {
+      "N": 164,
+      "sizes": [
+        [
+          74,
+          73
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "max_saved": 53,
+      "max_fraction": 0.3231707317073171,
+      "minimum_revealed": 111,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama23_mathfull.csv": {
+      "N": 5000,
+      "sizes": [
+        [
+          2450,
+          2450
+        ],
+        [
+          50,
+          50
+        ]
+      ],
+      "max_saved": 1586,
+      "max_fraction": 0.3172,
+      "minimum_revealed": 3414,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama23_mbpp.csv": {
+      "N": 500,
+      "sizes": [
+        [
+          203,
+          202
+        ],
+        [
+          48,
+          47
+        ]
+      ],
+      "max_saved": 164,
+      "max_fraction": 0.328,
+      "minimum_revealed": 336,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama23_mcq_n3000.csv": {
+      "N": 3000,
+      "sizes": [
+        [
+          1310,
+          1310
+        ],
+        [
+          190,
+          190
+        ]
+      ],
+      "max_saved": 972,
+      "max_fraction": 0.324,
+      "minimum_revealed": 2028,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama_gpqa.csv": {
+      "N": 448,
+      "sizes": [
+        [
+          156,
+          156
+        ],
+        [
+          68,
+          68
+        ]
+      ],
+      "max_saved": 146,
+      "max_fraction": 0.32589285714285715,
+      "minimum_revealed": 302,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama_gsm8k.csv": {
+      "N": 1319,
+      "sizes": [
+        [
+          135,
+          134
+        ],
+        [
+          525,
+          525
+        ]
+      ],
+      "max_saved": 434,
+      "max_fraction": 0.3290371493555724,
+      "minimum_revealed": 885,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama_humaneval.csv": {
+      "N": 164,
+      "sizes": [
+        [
+          39,
+          39
+        ],
+        [
+          43,
+          43
+        ]
+      ],
+      "max_saved": 53,
+      "max_fraction": 0.3231707317073171,
+      "minimum_revealed": 111,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama_mathfull.csv": {
+      "N": 5000,
+      "sizes": [
+        [
+          1905,
+          1904
+        ],
+        [
+          596,
+          595
+        ]
+      ],
+      "max_saved": 1652,
+      "max_fraction": 0.3304,
+      "minimum_revealed": 3348,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama_mbpp.csv": {
+      "N": 500,
+      "sizes": [
+        [
+          122,
+          121
+        ],
+        [
+          129,
+          128
+        ]
+      ],
+      "max_saved": 168,
+      "max_fraction": 0.336,
+      "minimum_revealed": 332,
+      "before_or_at_half_impossible": true
+    },
+    "results_llama_mcq_n3000.csv": {
+      "N": 3000,
+      "sizes": [
+        [
+          1025,
+          1024
+        ],
+        [
+          476,
+          475
+        ]
+      ],
+      "max_saved": 999,
+      "max_fraction": 0.333,
+      "minimum_revealed": 2001,
+      "before_or_at_half_impossible": true
+    },
+    "results_mistral_gpqa.csv": {
+      "N": 448,
+      "sizes": [
+        [
+          161,
+          161
+        ],
+        [
+          63,
+          63
+        ]
+      ],
+      "max_saved": 146,
+      "max_fraction": 0.32589285714285715,
+      "minimum_revealed": 302,
+      "before_or_at_half_impossible": true
+    },
+    "results_mistral_gsm8k.csv": {
+      "N": 1319,
+      "sizes": [
+        [
+          380,
+          379
+        ],
+        [
+          280,
+          280
+        ]
+      ],
+      "max_saved": 441,
+      "max_fraction": 0.33434420015163,
+      "minimum_revealed": 878,
+      "before_or_at_half_impossible": true
+    },
+    "results_mistral_humaneval.csv": {
+      "N": 164,
+      "sizes": [
+        [
+          61,
+          60
+        ],
+        [
+          22,
+          21
+        ]
+      ],
+      "max_saved": 55,
+      "max_fraction": 0.3353658536585366,
+      "minimum_revealed": 109,
+      "before_or_at_half_impossible": true
+    },
+    "results_mistral_mathfull.csv": {
+      "N": 5000,
+      "sizes": [
+        [
+          2272,
+          2271
+        ],
+        [
+          229,
+          228
+        ]
+      ],
+      "max_saved": 1614,
+      "max_fraction": 0.3228,
+      "minimum_revealed": 3386,
+      "before_or_at_half_impossible": true
+    },
+    "results_mistral_mbpp.csv": {
+      "N": 500,
+      "sizes": [
+        [
+          190,
+          189
+        ],
+        [
+          61,
+          60
+        ]
+      ],
+      "max_saved": 166,
+      "max_fraction": 0.332,
+      "minimum_revealed": 334,
+      "before_or_at_half_impossible": true
+    },
+    "results_mistral_mcq_n3000.csv": {
+      "N": 3000,
+      "sizes": [
+        [
+          1087,
+          1087
+        ],
+        [
+          413,
+          413
+        ]
+      ],
+      "max_saved": 992,
+      "max_fraction": 0.33066666666666666,
+      "minimum_revealed": 2008,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen2_gpqa.csv": {
+      "N": 448,
+      "sizes": [
+        [
+          156,
+          156
+        ],
+        [
+          68,
+          68
+        ]
+      ],
+      "max_saved": 146,
+      "max_fraction": 0.32589285714285715,
+      "minimum_revealed": 302,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen2_gsm8k.csv": {
+      "N": 1319,
+      "sizes": [
+        [
+          122,
+          122
+        ],
+        [
+          538,
+          537
+        ]
+      ],
+      "max_saved": 431,
+      "max_fraction": 0.32676269901440486,
+      "minimum_revealed": 888,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen2_humaneval.csv": {
+      "N": 164,
+      "sizes": [
+        [
+          25,
+          24
+        ],
+        [
+          58,
+          57
+        ]
+      ],
+      "max_saved": 55,
+      "max_fraction": 0.3353658536585366,
+      "minimum_revealed": 109,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen2_mathfull.csv": {
+      "N": 5000,
+      "sizes": [
+        [
+          1242,
+          1241
+        ],
+        [
+          1259,
+          1258
+        ]
+      ],
+      "max_saved": 1678,
+      "max_fraction": 0.3356,
+      "minimum_revealed": 3322,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen2_mbpp.csv": {
+      "N": 500,
+      "sizes": [
+        [
+          123,
+          123
+        ],
+        [
+          127,
+          127
+        ]
+      ],
+      "max_saved": 166,
+      "max_fraction": 0.332,
+      "minimum_revealed": 334,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen2_mcq_n3000.csv": {
+      "N": 3000,
+      "sizes": [
+        [
+          1001,
+          1000
+        ],
+        [
+          500,
+          499
+        ]
+      ],
+      "max_saved": 1000,
+      "max_fraction": 0.3333333333333333,
+      "minimum_revealed": 2000,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen_gpqa.csv": {
+      "N": 448,
+      "sizes": [
+        [
+          151,
+          150
+        ],
+        [
+          74,
+          73
+        ]
+      ],
+      "max_saved": 150,
+      "max_fraction": 0.33482142857142855,
+      "minimum_revealed": 298,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen_gsm8k.csv": {
+      "N": 1319,
+      "sizes": [
+        [
+          62,
+          61
+        ],
+        [
+          598,
+          598
+        ]
+      ],
+      "max_saved": 426,
+      "max_fraction": 0.32297194844579225,
+      "minimum_revealed": 893,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen_humaneval.csv": {
+      "N": 164,
+      "sizes": [
+        [
+          20,
+          19
+        ],
+        [
+          63,
+          62
+        ]
+      ],
+      "max_saved": 55,
+      "max_fraction": 0.3353658536585366,
+      "minimum_revealed": 109,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen_mathfull.csv": {
+      "N": 5000,
+      "sizes": [
+        [
+          746,
+          745
+        ],
+        [
+          1755,
+          1754
+        ]
+      ],
+      "max_saved": 1663,
+      "max_fraction": 0.3326,
+      "minimum_revealed": 3337,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen_mbpp.csv": {
+      "N": 500,
+      "sizes": [
+        [
+          102,
+          101
+        ],
+        [
+          149,
+          148
+        ]
+      ],
+      "max_saved": 168,
+      "max_fraction": 0.336,
+      "minimum_revealed": 332,
+      "before_or_at_half_impossible": true
+    },
+    "results_qwen_mcq_n3000.csv": {
+      "N": 3000,
+      "sizes": [
+        [
+          878,
+          877
+        ],
+        [
+          623,
+          622
+        ]
+      ],
+      "max_saved": 1005,
+      "max_fraction": 0.335,
+      "minimum_revealed": 1995,
+      "before_or_at_half_impossible": true
+    }
+  }
+}

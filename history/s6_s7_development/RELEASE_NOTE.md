@@ -1,0 +1,1 @@
+The original mixed-scope S6/S7 archive is catalogued by SHA-256. Its nested N5 correctness-grid archive is not redistributed here; consult original dataset terms and prior release scope. This directory preserves the analysis source and aggregate result, not a complete S6 raw-data bundle.

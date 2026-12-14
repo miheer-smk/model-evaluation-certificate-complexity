@@ -1,0 +1,1336 @@
+{
+  "tests": {
+    "general": 2000,
+    "guard": 1000,
+    "fast": 273
+  },
+  "replay": {
+    "panels": [
+      {
+        "panel": "results_dclm_150M_2_18750_37500_arc_challenge.csv",
+        "N": 1172,
+        "full_joint": false,
+        "full_joint_loss": false,
+        "joint_saved": 0.0,
+        "joint_loss_saved": 0.0,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 1,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 2,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 3,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 4,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 5,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 6,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 7,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 8,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 9,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 10,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 11,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 12,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 13,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 14,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 15,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 16,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 17,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 18,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 19,
+            "joint": 1172,
+            "joint_loss": 1172
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_150M_2_18750_37500_boolq.csv",
+        "N": 3270,
+        "full_joint": true,
+        "full_joint_loss": true,
+        "joint_saved": 0.05253822629969419,
+        "joint_loss_saved": 0.05253822629969419,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 3124,
+            "joint_loss": 3124
+          },
+          {
+            "order": 1,
+            "joint": 3081,
+            "joint_loss": 3081
+          },
+          {
+            "order": 2,
+            "joint": 3091,
+            "joint_loss": 3091
+          },
+          {
+            "order": 3,
+            "joint": 3094,
+            "joint_loss": 3094
+          },
+          {
+            "order": 4,
+            "joint": 3086,
+            "joint_loss": 3086
+          },
+          {
+            "order": 5,
+            "joint": 3074,
+            "joint_loss": 3074
+          },
+          {
+            "order": 6,
+            "joint": 3078,
+            "joint_loss": 3078
+          },
+          {
+            "order": 7,
+            "joint": 3130,
+            "joint_loss": 3130
+          },
+          {
+            "order": 8,
+            "joint": 3104,
+            "joint_loss": 3104
+          },
+          {
+            "order": 9,
+            "joint": 3124,
+            "joint_loss": 3124
+          },
+          {
+            "order": 10,
+            "joint": 3127,
+            "joint_loss": 3127
+          },
+          {
+            "order": 11,
+            "joint": 3093,
+            "joint_loss": 3093
+          },
+          {
+            "order": 12,
+            "joint": 3117,
+            "joint_loss": 3117
+          },
+          {
+            "order": 13,
+            "joint": 3073,
+            "joint_loss": 3073
+          },
+          {
+            "order": 14,
+            "joint": 3093,
+            "joint_loss": 3093
+          },
+          {
+            "order": 15,
+            "joint": 3072,
+            "joint_loss": 3072
+          },
+          {
+            "order": 16,
+            "joint": 3069,
+            "joint_loss": 3069
+          },
+          {
+            "order": 17,
+            "joint": 3081,
+            "joint_loss": 3081
+          },
+          {
+            "order": 18,
+            "joint": 3120,
+            "joint_loss": 3120
+          },
+          {
+            "order": 19,
+            "joint": 3133,
+            "joint_loss": 3133
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_150M_14_18750_37500_arc_challenge.csv",
+        "N": 1172,
+        "full_joint": false,
+        "full_joint_loss": false,
+        "joint_saved": 0.0,
+        "joint_loss_saved": 0.0,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 1,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 2,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 3,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 4,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 5,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 6,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 7,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 8,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 9,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 10,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 11,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 12,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 13,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 14,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 15,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 16,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 17,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 18,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 19,
+            "joint": 1172,
+            "joint_loss": 1172
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_150M_14_18750_37500_boolq.csv",
+        "N": 3270,
+        "full_joint": false,
+        "full_joint_loss": false,
+        "joint_saved": 0.0,
+        "joint_loss_saved": 0.0,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 1,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 2,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 3,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 4,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 5,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 6,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 7,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 8,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 9,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 10,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 11,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 12,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 13,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 14,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 15,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 16,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 17,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 18,
+            "joint": 3270,
+            "joint_loss": 3270
+          },
+          {
+            "order": 19,
+            "joint": 3270,
+            "joint_loss": 3270
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_150M_15_18750_37500_arc_challenge.csv",
+        "N": 1172,
+        "full_joint": true,
+        "full_joint_loss": true,
+        "joint_saved": 0.02768771331058021,
+        "joint_loss_saved": 0.02768771331058021,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 1154,
+            "joint_loss": 1154
+          },
+          {
+            "order": 1,
+            "joint": 1118,
+            "joint_loss": 1118
+          },
+          {
+            "order": 2,
+            "joint": 1152,
+            "joint_loss": 1152
+          },
+          {
+            "order": 3,
+            "joint": 1155,
+            "joint_loss": 1155
+          },
+          {
+            "order": 4,
+            "joint": 1140,
+            "joint_loss": 1140
+          },
+          {
+            "order": 5,
+            "joint": 1149,
+            "joint_loss": 1149
+          },
+          {
+            "order": 6,
+            "joint": 1130,
+            "joint_loss": 1130
+          },
+          {
+            "order": 7,
+            "joint": 1142,
+            "joint_loss": 1142
+          },
+          {
+            "order": 8,
+            "joint": 1156,
+            "joint_loss": 1156
+          },
+          {
+            "order": 9,
+            "joint": 1125,
+            "joint_loss": 1125
+          },
+          {
+            "order": 10,
+            "joint": 1126,
+            "joint_loss": 1126
+          },
+          {
+            "order": 11,
+            "joint": 1150,
+            "joint_loss": 1150
+          },
+          {
+            "order": 12,
+            "joint": 1138,
+            "joint_loss": 1138
+          },
+          {
+            "order": 13,
+            "joint": 1148,
+            "joint_loss": 1148
+          },
+          {
+            "order": 14,
+            "joint": 1118,
+            "joint_loss": 1118
+          },
+          {
+            "order": 15,
+            "joint": 1125,
+            "joint_loss": 1125
+          },
+          {
+            "order": 16,
+            "joint": 1134,
+            "joint_loss": 1134
+          },
+          {
+            "order": 17,
+            "joint": 1147,
+            "joint_loss": 1147
+          },
+          {
+            "order": 18,
+            "joint": 1156,
+            "joint_loss": 1156
+          },
+          {
+            "order": 19,
+            "joint": 1128,
+            "joint_loss": 1128
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_150M_15_18750_37500_boolq.csv",
+        "N": 3270,
+        "full_joint": true,
+        "full_joint_loss": true,
+        "joint_saved": 0.09735474006116208,
+        "joint_loss_saved": 0.09735474006116208,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 2984,
+            "joint_loss": 2984
+          },
+          {
+            "order": 1,
+            "joint": 2927,
+            "joint_loss": 2927
+          },
+          {
+            "order": 2,
+            "joint": 2895,
+            "joint_loss": 2895
+          },
+          {
+            "order": 3,
+            "joint": 2958,
+            "joint_loss": 2958
+          },
+          {
+            "order": 4,
+            "joint": 2952,
+            "joint_loss": 2952
+          },
+          {
+            "order": 5,
+            "joint": 2972,
+            "joint_loss": 2972
+          },
+          {
+            "order": 6,
+            "joint": 2956,
+            "joint_loss": 2956
+          },
+          {
+            "order": 7,
+            "joint": 2935,
+            "joint_loss": 2935
+          },
+          {
+            "order": 8,
+            "joint": 2920,
+            "joint_loss": 2920
+          },
+          {
+            "order": 9,
+            "joint": 2945,
+            "joint_loss": 2945
+          },
+          {
+            "order": 10,
+            "joint": 2946,
+            "joint_loss": 2946
+          },
+          {
+            "order": 11,
+            "joint": 2947,
+            "joint_loss": 2947
+          },
+          {
+            "order": 12,
+            "joint": 2983,
+            "joint_loss": 2983
+          },
+          {
+            "order": 13,
+            "joint": 2968,
+            "joint_loss": 2968
+          },
+          {
+            "order": 14,
+            "joint": 2949,
+            "joint_loss": 2949
+          },
+          {
+            "order": 15,
+            "joint": 2953,
+            "joint_loss": 2953
+          },
+          {
+            "order": 16,
+            "joint": 2970,
+            "joint_loss": 2970
+          },
+          {
+            "order": 17,
+            "joint": 2958,
+            "joint_loss": 2958
+          },
+          {
+            "order": 18,
+            "joint": 2928,
+            "joint_loss": 2928
+          },
+          {
+            "order": 19,
+            "joint": 2987,
+            "joint_loss": 2987
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_750M_2_13750_27500_arc_challenge.csv",
+        "N": 1172,
+        "full_joint": false,
+        "full_joint_loss": false,
+        "joint_saved": 0.0,
+        "joint_loss_saved": 0.0,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 1,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 2,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 3,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 4,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 5,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 6,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 7,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 8,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 9,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 10,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 11,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 12,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 13,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 14,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 15,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 16,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 17,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 18,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 19,
+            "joint": 1172,
+            "joint_loss": 1172
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_750M_2_13750_27500_boolq.csv",
+        "N": 3270,
+        "full_joint": true,
+        "full_joint_loss": true,
+        "joint_saved": 0.12801223241590215,
+        "joint_loss_saved": 0.12801223241590215,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 2854,
+            "joint_loss": 2854
+          },
+          {
+            "order": 1,
+            "joint": 2835,
+            "joint_loss": 2835
+          },
+          {
+            "order": 2,
+            "joint": 2806,
+            "joint_loss": 2806
+          },
+          {
+            "order": 3,
+            "joint": 2861,
+            "joint_loss": 2861
+          },
+          {
+            "order": 4,
+            "joint": 2866,
+            "joint_loss": 2866
+          },
+          {
+            "order": 5,
+            "joint": 2865,
+            "joint_loss": 2865
+          },
+          {
+            "order": 6,
+            "joint": 2869,
+            "joint_loss": 2869
+          },
+          {
+            "order": 7,
+            "joint": 2849,
+            "joint_loss": 2849
+          },
+          {
+            "order": 8,
+            "joint": 2880,
+            "joint_loss": 2880
+          },
+          {
+            "order": 9,
+            "joint": 2808,
+            "joint_loss": 2808
+          },
+          {
+            "order": 10,
+            "joint": 2845,
+            "joint_loss": 2845
+          },
+          {
+            "order": 11,
+            "joint": 2834,
+            "joint_loss": 2834
+          },
+          {
+            "order": 12,
+            "joint": 2841,
+            "joint_loss": 2841
+          },
+          {
+            "order": 13,
+            "joint": 2845,
+            "joint_loss": 2845
+          },
+          {
+            "order": 14,
+            "joint": 2884,
+            "joint_loss": 2884
+          },
+          {
+            "order": 15,
+            "joint": 2866,
+            "joint_loss": 2866
+          },
+          {
+            "order": 16,
+            "joint": 2886,
+            "joint_loss": 2886
+          },
+          {
+            "order": 17,
+            "joint": 2842,
+            "joint_loss": 2842
+          },
+          {
+            "order": 18,
+            "joint": 2829,
+            "joint_loss": 2829
+          },
+          {
+            "order": 19,
+            "joint": 2863,
+            "joint_loss": 2863
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_750M_14_13750_27500_arc_challenge.csv",
+        "N": 1172,
+        "full_joint": false,
+        "full_joint_loss": false,
+        "joint_saved": 0.0,
+        "joint_loss_saved": 0.0,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 1,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 2,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 3,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 4,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 5,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 6,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 7,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 8,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 9,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 10,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 11,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 12,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 13,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 14,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 15,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 16,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 17,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 18,
+            "joint": 1172,
+            "joint_loss": 1172
+          },
+          {
+            "order": 19,
+            "joint": 1172,
+            "joint_loss": 1172
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_750M_14_13750_27500_boolq.csv",
+        "N": 3270,
+        "full_joint": true,
+        "full_joint_loss": true,
+        "joint_saved": 0.015642201834862375,
+        "joint_loss_saved": 0.015642201834862375,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 3221,
+            "joint_loss": 3221
+          },
+          {
+            "order": 1,
+            "joint": 3205,
+            "joint_loss": 3205
+          },
+          {
+            "order": 2,
+            "joint": 3218,
+            "joint_loss": 3218
+          },
+          {
+            "order": 3,
+            "joint": 3216,
+            "joint_loss": 3216
+          },
+          {
+            "order": 4,
+            "joint": 3208,
+            "joint_loss": 3208
+          },
+          {
+            "order": 5,
+            "joint": 3214,
+            "joint_loss": 3214
+          },
+          {
+            "order": 6,
+            "joint": 3216,
+            "joint_loss": 3216
+          },
+          {
+            "order": 7,
+            "joint": 3230,
+            "joint_loss": 3230
+          },
+          {
+            "order": 8,
+            "joint": 3218,
+            "joint_loss": 3218
+          },
+          {
+            "order": 9,
+            "joint": 3213,
+            "joint_loss": 3213
+          },
+          {
+            "order": 10,
+            "joint": 3220,
+            "joint_loss": 3220
+          },
+          {
+            "order": 11,
+            "joint": 3231,
+            "joint_loss": 3231
+          },
+          {
+            "order": 12,
+            "joint": 3201,
+            "joint_loss": 3201
+          },
+          {
+            "order": 13,
+            "joint": 3214,
+            "joint_loss": 3214
+          },
+          {
+            "order": 14,
+            "joint": 3240,
+            "joint_loss": 3240
+          },
+          {
+            "order": 15,
+            "joint": 3234,
+            "joint_loss": 3234
+          },
+          {
+            "order": 16,
+            "joint": 3206,
+            "joint_loss": 3206
+          },
+          {
+            "order": 17,
+            "joint": 3215,
+            "joint_loss": 3215
+          },
+          {
+            "order": 18,
+            "joint": 3220,
+            "joint_loss": 3220
+          },
+          {
+            "order": 19,
+            "joint": 3237,
+            "joint_loss": 3237
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_750M_15_13750_27500_arc_challenge.csv",
+        "N": 1172,
+        "full_joint": true,
+        "full_joint_loss": true,
+        "joint_saved": 0.07982081911262798,
+        "joint_loss_saved": 0.07982081911262798,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 1070,
+            "joint_loss": 1070
+          },
+          {
+            "order": 1,
+            "joint": 1062,
+            "joint_loss": 1062
+          },
+          {
+            "order": 2,
+            "joint": 1076,
+            "joint_loss": 1076
+          },
+          {
+            "order": 3,
+            "joint": 1066,
+            "joint_loss": 1066
+          },
+          {
+            "order": 4,
+            "joint": 1073,
+            "joint_loss": 1073
+          },
+          {
+            "order": 5,
+            "joint": 1100,
+            "joint_loss": 1100
+          },
+          {
+            "order": 6,
+            "joint": 1065,
+            "joint_loss": 1065
+          },
+          {
+            "order": 7,
+            "joint": 1098,
+            "joint_loss": 1098
+          },
+          {
+            "order": 8,
+            "joint": 1097,
+            "joint_loss": 1097
+          },
+          {
+            "order": 9,
+            "joint": 1091,
+            "joint_loss": 1091
+          },
+          {
+            "order": 10,
+            "joint": 1081,
+            "joint_loss": 1081
+          },
+          {
+            "order": 11,
+            "joint": 1089,
+            "joint_loss": 1089
+          },
+          {
+            "order": 12,
+            "joint": 1064,
+            "joint_loss": 1064
+          },
+          {
+            "order": 13,
+            "joint": 1039,
+            "joint_loss": 1039
+          },
+          {
+            "order": 14,
+            "joint": 1080,
+            "joint_loss": 1080
+          },
+          {
+            "order": 15,
+            "joint": 1094,
+            "joint_loss": 1094
+          },
+          {
+            "order": 16,
+            "joint": 1084,
+            "joint_loss": 1084
+          },
+          {
+            "order": 17,
+            "joint": 1092,
+            "joint_loss": 1092
+          },
+          {
+            "order": 18,
+            "joint": 1096,
+            "joint_loss": 1096
+          },
+          {
+            "order": 19,
+            "joint": 1052,
+            "joint_loss": 1052
+          }
+        ]
+      },
+      {
+        "panel": "results_dclm_750M_15_13750_27500_boolq.csv",
+        "N": 3270,
+        "full_joint": true,
+        "full_joint_loss": true,
+        "joint_saved": 0.02903669724770641,
+        "joint_loss_saved": 0.02903669724770641,
+        "orders": [
+          {
+            "order": 0,
+            "joint": 3181,
+            "joint_loss": 3181
+          },
+          {
+            "order": 1,
+            "joint": 3176,
+            "joint_loss": 3176
+          },
+          {
+            "order": 2,
+            "joint": 3180,
+            "joint_loss": 3180
+          },
+          {
+            "order": 3,
+            "joint": 3157,
+            "joint_loss": 3157
+          },
+          {
+            "order": 4,
+            "joint": 3178,
+            "joint_loss": 3178
+          },
+          {
+            "order": 5,
+            "joint": 3158,
+            "joint_loss": 3158
+          },
+          {
+            "order": 6,
+            "joint": 3179,
+            "joint_loss": 3179
+          },
+          {
+            "order": 7,
+            "joint": 3172,
+            "joint_loss": 3172
+          },
+          {
+            "order": 8,
+            "joint": 3161,
+            "joint_loss": 3161
+          },
+          {
+            "order": 9,
+            "joint": 3188,
+            "joint_loss": 3188
+          },
+          {
+            "order": 10,
+            "joint": 3185,
+            "joint_loss": 3185
+          },
+          {
+            "order": 11,
+            "joint": 3177,
+            "joint_loss": 3177
+          },
+          {
+            "order": 12,
+            "joint": 3161,
+            "joint_loss": 3161
+          },
+          {
+            "order": 13,
+            "joint": 3181,
+            "joint_loss": 3181
+          },
+          {
+            "order": 14,
+            "joint": 3173,
+            "joint_loss": 3173
+          },
+          {
+            "order": 15,
+            "joint": 3161,
+            "joint_loss": 3161
+          },
+          {
+            "order": 16,
+            "joint": 3194,
+            "joint_loss": 3194
+          },
+          {
+            "order": 17,
+            "joint": 3176,
+            "joint_loss": 3176
+          },
+          {
+            "order": 18,
+            "joint": 3181,
+            "joint_loss": 3181
+          },
+          {
+            "order": 19,
+            "joint": 3182,
+            "joint_loss": 3182
+          }
+        ]
+      }
+    ],
+    "macro_joint": 0.035841052523544616,
+    "macro_joint_loss": 0.035841052523544616,
+    "full_joint": 7,
+    "full_joint_loss": 7,
+    "half_or_earlier": 0
+  }
+}

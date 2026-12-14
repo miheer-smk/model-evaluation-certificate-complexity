@@ -1,0 +1,52 @@
+[
+  {
+    "task": "arc_challenge",
+    "request_records": 9374,
+    "schema": {
+      "request_type": "str",
+      "doc": {
+        "id": "str",
+        "query": "str",
+        "choices": {
+          "length": 4,
+          "element_schema": "str"
+        },
+        "gold": "int"
+      },
+      "request": {
+        "context": "str",
+        "continuation": "str"
+      },
+      "idx": "int",
+      "task_name": "str",
+      "doc_id": "int",
+      "native_id": "str",
+      "label": "int"
+    }
+  },
+  {
+    "task": "boolq",
+    "request_records": 6540,
+    "schema": {
+      "request_type": "str",
+      "doc": {
+        "idx": "int",
+        "query": "str",
+        "choices": {
+          "length": 2,
+          "element_schema": "str"
+        },
+        "gold": "int"
+      },
+      "request": {
+        "context": "str",
+        "continuation": "str"
+      },
+      "idx": "int",
+      "task_name": "str",
+      "doc_id": "int",
+      "native_id": "int",
+      "label": "int"
+    }
+  }
+]

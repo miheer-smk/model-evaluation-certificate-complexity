@@ -1,0 +1,1 @@
+comparison_id,parent_checkpoint_id,candidate_checkpoint_id,parent_revision_or_sha256,candidate_revision_or_sha256,source_and_provenance,recipe_group,previously_evaluated,independence_notes,owner_review_status

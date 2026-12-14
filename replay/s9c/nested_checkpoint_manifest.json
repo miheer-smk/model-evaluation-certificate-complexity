@@ -1,0 +1,230 @@
+[
+  {
+    "size": "150M",
+    "seed": 2,
+    "role": "midpoint",
+    "step": 18750,
+    "member": "dclm-baseline/150M/seed-2/step-18750.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\150M_seed-2_step-18750.tar.gz",
+    "bytes": 8382712,
+    "sha256": "39736f61b7f6dc14afab5aaa918ad1bb9deecdd57cf1d2b0bdf5ae9c2d0c9bba",
+    "arc_candidates": [
+      "step-18750/arc_challenge-metrics.json",
+      "step-18750/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-18750/boolq-metrics.json",
+      "step-18750/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "150M",
+    "seed": 2,
+    "role": "final",
+    "step": 37500,
+    "member": "dclm-baseline/150M/seed-2/step-37500.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\150M_seed-2_step-37500.tar.gz",
+    "bytes": 8388666,
+    "sha256": "131148fd63678c7423c986c9647398c8ff3a8f4c6b82ff3f3e890289924d0f6c",
+    "arc_candidates": [
+      "step-37500/arc_challenge-metrics.json",
+      "step-37500/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-37500/boolq-metrics.json",
+      "step-37500/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "150M",
+    "seed": 14,
+    "role": "midpoint",
+    "step": 18750,
+    "member": "dclm-baseline/150M/seed-14/step-18750.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\150M_seed-14_step-18750.tar.gz",
+    "bytes": 8386900,
+    "sha256": "0c14c0cc02b100a835eb3e87112a488477555ed9683e1874d54f8a744c270bbb",
+    "arc_candidates": [
+      "step-18750/arc_challenge-metrics.json",
+      "step-18750/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-18750/boolq-metrics.json",
+      "step-18750/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "150M",
+    "seed": 14,
+    "role": "final",
+    "step": 37500,
+    "member": "dclm-baseline/150M/seed-14/step-37500.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\150M_seed-14_step-37500.tar.gz",
+    "bytes": 8387141,
+    "sha256": "a47a7929adc7caa153f0c772d8ab7c29a76b8cd81d907de6a16caed8e6209e95",
+    "arc_candidates": [
+      "step-37500/arc_challenge-metrics.json",
+      "step-37500/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-37500/boolq-metrics.json",
+      "step-37500/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "150M",
+    "seed": 15,
+    "role": "midpoint",
+    "step": 18750,
+    "member": "dclm-baseline/150M/seed-15/step-18750.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\150M_seed-15_step-18750.tar.gz",
+    "bytes": 8383264,
+    "sha256": "e967b9e367ea38fc10c4d8b65fe44ac8fa0d8b6cacc2bed7e4ec6ceb6ae7b01d",
+    "arc_candidates": [
+      "step-18750/arc_challenge-metrics.json",
+      "step-18750/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-18750/boolq-metrics.json",
+      "step-18750/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "150M",
+    "seed": 15,
+    "role": "final",
+    "step": 37500,
+    "member": "dclm-baseline/150M/seed-15/step-37500.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\150M_seed-15_step-37500.tar.gz",
+    "bytes": 8385698,
+    "sha256": "27d3ca24fb39ba4af4c254b3efc9e0e3288ecfd6fe64714d56924ecd627d1330",
+    "arc_candidates": [
+      "step-37500/arc_challenge-metrics.json",
+      "step-37500/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-37500/boolq-metrics.json",
+      "step-37500/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "750M",
+    "seed": 2,
+    "role": "midpoint",
+    "step": 13750,
+    "member": "dclm-baseline/750M/seed-2/step-13750.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\750M_seed-2_step-13750.tar.gz",
+    "bytes": 8396252,
+    "sha256": "cd955392f596a159ec1982ae987a5ae290284e35cc8cb0b9850a7ccdda661d51",
+    "arc_candidates": [
+      "step-13750/arc_challenge-metrics.json",
+      "step-13750/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-13750/boolq-metrics.json",
+      "step-13750/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "750M",
+    "seed": 2,
+    "role": "final",
+    "step": 27500,
+    "member": "dclm-baseline/750M/seed-2/step-27500.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\750M_seed-2_step-27500.tar.gz",
+    "bytes": 8396914,
+    "sha256": "d0178140ab5043ed8964fdb794e737d9c35dede1f5c701904d66b6ea2c0813e1",
+    "arc_candidates": [
+      "step-27500/arc_challenge-metrics.json",
+      "step-27500/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-27500/boolq-metrics.json",
+      "step-27500/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "750M",
+    "seed": 14,
+    "role": "midpoint",
+    "step": 13750,
+    "member": "dclm-baseline/750M/seed-14/step-13750.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\750M_seed-14_step-13750.tar.gz",
+    "bytes": 8395915,
+    "sha256": "98271fbfdb89fafa24b987b66f528e6aec2bb81d23abc3ac74e6bcc2287e5583",
+    "arc_candidates": [
+      "step-13750/arc_challenge-metrics.json",
+      "step-13750/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-13750/boolq-metrics.json",
+      "step-13750/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "750M",
+    "seed": 14,
+    "role": "final",
+    "step": 27500,
+    "member": "dclm-baseline/750M/seed-14/step-27500.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\750M_seed-14_step-27500.tar.gz",
+    "bytes": 8398014,
+    "sha256": "e9c618db11fe002870662a7d72bfec5249a5169960c7187fafc9a02015214406",
+    "arc_candidates": [
+      "step-27500/arc_challenge-metrics.json",
+      "step-27500/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-27500/boolq-metrics.json",
+      "step-27500/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "750M",
+    "seed": 15,
+    "role": "midpoint",
+    "step": 13750,
+    "member": "dclm-baseline/750M/seed-15/step-13750.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\750M_seed-15_step-13750.tar.gz",
+    "bytes": 8397491,
+    "sha256": "32a58a32f26a9eb58047db1711d5dff3f6a0286171676e912193c314ea9f201f",
+    "arc_candidates": [
+      "step-13750/arc_challenge-metrics.json",
+      "step-13750/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-13750/boolq-metrics.json",
+      "step-13750/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  },
+  {
+    "size": "750M",
+    "seed": 15,
+    "role": "final",
+    "step": 27500,
+    "member": "dclm-baseline/750M/seed-15/step-27500.tar.gz",
+    "local_file": "E:\\SELF-EDIT-Dev\\Paper1-S9B-DataDecide\\selected_checkpoints\\750M_seed-15_step-27500.tar.gz",
+    "bytes": 8401004,
+    "sha256": "6bb9b04a070f140dd5a505abec04898cab8dad8a5ea62f99f842d68b76d7ff24",
+    "arc_candidates": [
+      "step-27500/arc_challenge-metrics.json",
+      "step-27500/arc_challenge-predictions.jsonl"
+    ],
+    "boolq_candidates": [
+      "step-27500/boolq-metrics.json",
+      "step-27500/boolq-predictions.jsonl"
+    ],
+    "inner_file_count": 132
+  }
+]

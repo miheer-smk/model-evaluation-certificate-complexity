@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "raw_archive_sha256": "772d4cf75f058820e01809e1221cb7b710665a742309f8e66c70c072b7fcd87e",
+  "revision": "23f3b2e186ca6c39026e3efa00e4af397680c075",
+  "request_sha256": {
+    "arc_challenge": "344f79a1ea1fcac28ce5de898d0866c855dfb7af517a7f795e7f9702c9796859",
+    "boolq": "579455ad73108b8b273599da303a405491c089103bc2c2d0b572e7b1c43db0e1"
+  },
+  "request_download_manifest_verified": true,
+  "panels": [
+    {
+      "panel": "results_dclm_150M_2_18750_37500_arc_challenge.csv",
+      "rows": 1172,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_150M_2_18750_37500_boolq.csv",
+      "rows": 3270,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_150M_14_18750_37500_arc_challenge.csv",
+      "rows": 1172,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_150M_14_18750_37500_boolq.csv",
+      "rows": 3270,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_150M_15_18750_37500_arc_challenge.csv",
+      "rows": 1172,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_150M_15_18750_37500_boolq.csv",
+      "rows": 3270,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_750M_2_13750_27500_arc_challenge.csv",
+      "rows": 1172,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_750M_2_13750_27500_boolq.csv",
+      "rows": 3270,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_750M_14_13750_27500_arc_challenge.csv",
+      "rows": 1172,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_750M_14_13750_27500_boolq.csv",
+      "rows": 3270,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_750M_15_13750_27500_arc_challenge.csv",
+      "rows": 1172,
+      "exact_match": true
+    },
+    {
+      "panel": "results_dclm_750M_15_13750_27500_boolq.csv",
+      "rows": 3270,
+      "exact_match": true
+    }
+  ],
+  "paired_rows": 26652,
+  "exact_option_text_identity_from_predictions": false,
+  "chronology_attested": false,
+  "new_inference": false
+}

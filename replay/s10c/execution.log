@@ -1,0 +1,20 @@
+PASS 2000 general objectives; 1000 joint-loss comparisons; 273 fast two-cell comparisons
+1 results_dclm_150M_2_18750_37500_arc_challenge.csv 0.0 0.0 False False
+2 results_dclm_150M_2_18750_37500_boolq.csv 0.05253822629969419 0.05253822629969419 True True
+3 results_dclm_150M_14_18750_37500_arc_challenge.csv 0.0 0.0 False False
+4 results_dclm_150M_14_18750_37500_boolq.csv 0.0 0.0 False False
+5 results_dclm_150M_15_18750_37500_arc_challenge.csv 0.02768771331058021 0.02768771331058021 True True
+6 results_dclm_150M_15_18750_37500_boolq.csv 0.09735474006116208 0.09735474006116208 True True
+7 results_dclm_750M_2_13750_27500_arc_challenge.csv 0.0 0.0 False False
+8 results_dclm_750M_2_13750_27500_boolq.csv 0.12801223241590215 0.12801223241590215 True True
+9 results_dclm_750M_14_13750_27500_arc_challenge.csv 0.0 0.0 False False
+10 results_dclm_750M_14_13750_27500_boolq.csv 0.015642201834862375 0.015642201834862375 True True
+11 results_dclm_750M_15_13750_27500_arc_challenge.csv 0.07982081911262798 0.07982081911262798 True True
+12 results_dclm_750M_15_13750_27500_boolq.csv 0.02903669724770641 0.02903669724770641 True True
+{
+  "macro_joint": 0.035841052523544616,
+  "macro_joint_loss": 0.035841052523544616,
+  "full_joint": 7,
+  "full_joint_loss": 7,
+  "half_or_earlier": 0
+}

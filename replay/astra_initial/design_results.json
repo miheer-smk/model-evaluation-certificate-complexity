@@ -1,0 +1,250 @@
+{
+  "normalized_position_squares": 24,
+  "counts": [
+    {
+      "directed_neighbors": 4,
+      "has_orthogonal_mate": false,
+      "count": 6
+    },
+    {
+      "directed_neighbors": 8,
+      "has_orthogonal_mate": false,
+      "count": 6
+    },
+    {
+      "directed_neighbors": 8,
+      "has_orthogonal_mate": true,
+      "count": 6
+    },
+    {
+      "directed_neighbors": 12,
+      "has_orthogonal_mate": false,
+      "count": 6
+    }
+  ],
+  "four": {
+    "positions_by_content": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ]
+    ],
+    "labels_by_content": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ]
+    ],
+    "position_label_counts": [
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        2
+      ]
+    ],
+    "rank": 9,
+    "neighbors": 12,
+    "multiplicities": [
+      1
+    ],
+    "distinct_triples": 16
+  },
+  "eight": {
+    "positions_by_content": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ]
+    ],
+    "labels_by_content": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "position_label_counts": [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rank": 9,
+    "neighbors": 12,
+    "multiplicities": [
+      2
+    ],
+    "distinct_triples": 32
+  },
+  "nested_variance_check": {
+    "samples": 210,
+    "theory": 0.10374603174603175,
+    "enumerated": 0.10374603174603175
+  }
+}

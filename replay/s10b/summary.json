@@ -1,0 +1,55 @@
+{
+  "scope": "Exploratory retrospective development on already revealed S9C archive; not fresh validation. No model inference. Conditional on archived correctness and request mapping. Strict joint certificate only, no loss guard. Policies have in-process simulated label oracle, not security isolation. Equal unit label costs.",
+  "methods": {
+    "random": {
+      "macro_saved": 0.03584105252354462,
+      "delta_vs_random": 0.0,
+      "half_or_earlier": 0,
+      "marginals": {
+        "arc_challenge": 0.017918088737201365,
+        "boolq": 0.05376401630988787,
+        "150M": 0.029596779945239415,
+        "750M": 0.04208532510184983
+      }
+    },
+    "balanced": {
+      "macro_saved": 0.03537406325995971,
+      "delta_vs_random": -0.00046698926358491183,
+      "half_or_earlier": 0,
+      "marginals": {
+        "arc_challenge": 0.017697667804323094,
+        "boolq": 0.053050458715596334,
+        "150M": 0.029606751834340524,
+        "750M": 0.0411413746855789
+      }
+    },
+    "adaptive": {
+      "macro_saved": 0.05955562687652427,
+      "delta_vs_random": 0.023714574352979648,
+      "half_or_earlier": 0,
+      "marginals": {
+        "arc_challenge": 0.02194254835039818,
+        "boolq": 0.09716870540265035,
+        "150M": 0.039448788935160545,
+        "750M": 0.079662464817888
+      }
+    },
+    "adaptive_high_gap": {
+      "macro_saved": 0.038995174527629045,
+      "delta_vs_random": 0.0031541220040844226,
+      "half_or_earlier": 0,
+      "marginals": {
+        "arc_challenge": 0.01478953356086462,
+        "boolq": 0.06320081549439348,
+        "150M": 0.029455907985513143,
+        "750M": 0.048534441069744944
+      }
+    }
+  },
+  "panels": 12,
+  "orders_per_method_panel": 20,
+  "replays": 960,
+  "false_exclusions": 0,
+  "oracle_lower_macro": 0.16753878295115732,
+  "oracle_upper_macro": 0.16778292680381168
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+repro-output/
+raw-data/
+.env
+*.safetensors
+*.pt
+*.pth
+*.pem
+*.key

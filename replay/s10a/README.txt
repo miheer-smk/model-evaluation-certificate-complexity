@@ -1,0 +1,6 @@
+S10A exploratory analysis of completed S9C data. NOT an independent validation or deployable ordering policy.
+The hidden-count vector has eight components: unrevealed flips/nonflips in each of four cells.
+A feasible vector is a hindsight witness, and all 16 completions at the rectangle corners have positive exact scaled objective. Therefore a reveal ordering exists that excludes at or before that prefix.
+For each corner Q is concave in the hidden-count vector. Its tangent at any point is an upper bound. With integer scaling, strict positivity implies Q >= 1, so every feasible vector satisfies each tangent inequality g*x >= b. Any nonnegative rational multipliers give the upper bound -sum(lambda*b)+sum(u_j*max(0,1+sum(lambda*g_j))) using box bounds 0<=x_j<=u_j. Its floor is a rigorous integer upper bound. Floating point optimization only generated candidate witnesses and dual weights; all certificates are checked with exact arithmetic. No proof of actual adaptive policy efficiency.
+Run verify_s10a.py with the original S9C evidence ZIP. No SciPy needed for verification.
+Scope: fixed four-cell proxy family, strict joint variance certificate, original panel definitions; no separate loss guard, no causal or deployment claim. Original S9C failed practical criteria and is not relabeled.

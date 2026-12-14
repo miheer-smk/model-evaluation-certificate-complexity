@@ -1,0 +1,158 @@
+[
+  {
+    "name": "P1-N4H_Evidence_20261207-104536(1).zip",
+    "bytes": 6333,
+    "sha256": "d7f4b1d9d8b1814fdd0037d9d1977f82d4b83c3c9503e6b86c413e7f4c0d9e4a",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "P1-N5_Evidence_20261207-105726(3).zip",
+    "bytes": 210065,
+    "sha256": "2a0157435d31f9fc8c0b144a1e026e2a895f83296da439a6eceb9f1eb3f08c01",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "P1-N6_Evidence_20261207-142413.zip",
+    "bytes": 133493,
+    "sha256": "6b37e99b4f3cdf49ee30020ed10dcc54b9067285d7c034417641b314b11c5905",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "P1-N7_Evidence_20261207-143344.zip",
+    "bytes": 435580,
+    "sha256": "06e9461005112f93c01d9aa903a0920125133c68bb1feb52e3ae7ef4a9d2d1b5",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "P1-S2_Blinded_Review_Evidence.zip",
+    "bytes": 27645,
+    "sha256": "c404677e5943ff73eb5251c3bcca9e87c0f09e5bdf182f9bf73b86137a85ad91",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "P1-S3_Controlled_Unblinding_Evidence.zip",
+    "bytes": 22724,
+    "sha256": "e19ecdc9f3d78348603644fa3a5fe3efc94ea42d0aebe75a31039ec87b26c233",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "P1-S4_Methodology_Design.zip",
+    "bytes": 9442,
+    "sha256": "87d3ddf22b771cecc5da8ab5b8bc23ae419bc963d701391da01b3418235b7e80",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "Paper1-S10A-Oracle-Evidence.zip",
+    "bytes": 8538,
+    "sha256": "6c8dcca73e52b81f3d3d20c2696b848fef86f882f34714fb174c889ab9106826",
+    "disposition": "included"
+  },
+  {
+    "name": "Paper1-S10B-Adaptive-Evidence.zip",
+    "bytes": 61638,
+    "sha256": "045ff0e6d1176dbd77b0f8c55971ee75c9a216c97f5e6125cfcacc105b4bef0d",
+    "disposition": "included"
+  },
+  {
+    "name": "Paper1-S10C-Theory-Evidence.zip",
+    "bytes": 12316,
+    "sha256": "76529665cea1bcc0c918b3665a35242ae0c3b8e3fb00558c85f45005d8bada57",
+    "disposition": "included"
+  },
+  {
+    "name": "Paper1-S11-Verification.zip",
+    "bytes": 15264,
+    "sha256": "e223ac4cd4252243118841f962cd7359338664e959a66eeffa0cd7e44eca6c18",
+    "disposition": "included"
+  },
+  {
+    "name": "Paper1-S9C-Evidence-20261214-140944.zip",
+    "bytes": 1090717,
+    "sha256": "593c05f353304fd07c27629eb1f3c32192643797bcaafbab0d45a1add877c361",
+    "disposition": "included"
+  },
+  {
+    "name": "SELF-EDIT_Paper1_Astra_Review_Package.zip",
+    "bytes": 1207839,
+    "sha256": "82d264f4394ca8cab9b51728ed4366abdd0cdd30e4128e55417ec9ffa5370a9c",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF-EDIT_Paper1_Math_Replay(1).zip",
+    "bytes": 37243,
+    "sha256": "4dba17d3381030e0fa7627fc71b984067ceaca0a7a21dc8c4bce984a6f466e6a",
+    "disposition": "included"
+  },
+  {
+    "name": "SELF-EDIT_Paper1_Public_Branch_Overlay.zip",
+    "bytes": 404975,
+    "sha256": "cb8c3e042d96acbe501e6e0020d0e3932239a3f51f6cd3f05bfd442eacef90a9",
+    "disposition": "included"
+  },
+  {
+    "name": "SELF-EDIT_Paper1_Replay_Kit(1).zip",
+    "bytes": 44756,
+    "sha256": "b8d8e540619a2d631518602dc96da5e7f5c430b9229355d52fa61d57dbcfb561",
+    "disposition": "included"
+  },
+  {
+    "name": "SELF-EDIT_Paper1_S9A_Replay%282%29.zip",
+    "bytes": 43643,
+    "sha256": "fc873e5d0f57e4a4adcf50bff386aa6207faec1140dced4070769ba559274e51",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF-EDIT_Paper1_S9A_Replay(2).zip",
+    "bytes": 43643,
+    "sha256": "fc873e5d0f57e4a4adcf50bff386aa6207faec1140dced4070769ba559274e51",
+    "disposition": "included"
+  },
+  {
+    "name": "SELF-EDIT_Stage17A_Evidence%282%29.zip",
+    "bytes": 82001277,
+    "sha256": "8ddc1028d5cdd80f0082ca57696da04397e6acb00f9a7e7c89a00479569a4f40",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF-EDIT_Stage17A_Evidence(2).zip",
+    "bytes": 82001277,
+    "sha256": "8ddc1028d5cdd80f0082ca57696da04397e6acb00f9a7e7c89a00479569a4f40",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF-EDIT_Stage18B_Evidence%282%29.zip",
+    "bytes": 82174613,
+    "sha256": "94363a013efafb36ff02099823f2df9aa8206b46720b76d7a2616f08545e126f",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF-EDIT_Stage18B_Evidence(2).zip",
+    "bytes": 82174613,
+    "sha256": "94363a013efafb36ff02099823f2df9aa8206b46720b76d7a2616f08545e126f",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF-EDIT_Stage20A3_Evidence_20261206-161805(2).zip",
+    "bytes": 89022,
+    "sha256": "7808174b606fca576790cc83542ac936c16e5942c7206225f12ae80d095005ee",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF-EDIT_Stage20A4_Evidence_20261206-170029(2).zip",
+    "bytes": 29676,
+    "sha256": "04b5c1610945472b064446fe667b22e2172a0b2ad15dffe0ab6163994cfc6649",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF_EDIT_Paper1_S6_S7.zip",
+    "bytes": 217132,
+    "sha256": "5db0c4dad39ad57c64cdb5244f5d58cb0a517d93c86841eae762ca3db82f6502",
+    "disposition": "catalogue only; prior release restrictions or duplicate"
+  },
+  {
+    "name": "SELF_EDIT_Paper1_S8_Protocol_Draft.zip",
+    "bytes": 6009,
+    "sha256": "b3ceb44be840cb0c356e53cf0c03d4bbb14ea31f3470f1b7453b2db1877c6d7f",
+    "disposition": "included"
+  }
+]

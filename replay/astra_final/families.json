@@ -1,0 +1,66 @@
+{
+  "witnesses": 1000,
+  "rate_settings": 5119,
+  "small": [
+    {
+      "n": 3,
+      "flips": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "states": 576,
+      "optimum_saved": "0",
+      "test_upper": "3037/675"
+    },
+    {
+      "n": 3,
+      "flips": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "states": 1296,
+      "optimum_saved": "0",
+      "test_upper": "211/45"
+    },
+    {
+      "n": 4,
+      "flips": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "states": 5184,
+      "optimum_saved": "2",
+      "test_upper": "548/63"
+    },
+    {
+      "n": 5,
+      "flips": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "states": 20736,
+      "optimum_saved": "169/50",
+      "test_upper": "2419/225"
+    },
+    {
+      "n": 6,
+      "flips": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "states": 57591,
+      "optimum_saved": "31352/5625",
+      "test_upper": "20992/1485"
+    }
+  ]
+}

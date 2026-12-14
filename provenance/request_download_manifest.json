@@ -1,0 +1,16 @@
+[
+  {
+    "Task": "arc_challenge",
+    "File": "arc_challenge-requests.jsonl.gz",
+    "Revision": "23f3b2e186ca6c39026e3efa00e4af397680c075",
+    "SHA256": "344F79A1EA1FCAC28CE5DE898D0866C855DFB7AF517A7F795E7F9702C9796859",
+    "Bytes": 460325
+  },
+  {
+    "Task": "boolq",
+    "File": "boolq-requests.jsonl.gz",
+    "Revision": "23f3b2e186ca6c39026e3efa00e4af397680c075",
+    "SHA256": "579455AD73108B8B273599DA303A405491C089103BC2C2D0B572E7B1C43DB0E1",
+    "Bytes": 1284304
+  }
+]

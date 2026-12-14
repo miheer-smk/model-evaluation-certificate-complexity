@@ -1,0 +1,11 @@
+{
+  "small_queue_cases": 174,
+  "excludable_cases": 27,
+  "all_exact_matches": true,
+  "pivotal_polynomials": [
+    "256*t**2 - 414*t + 119",
+    "-92*t**2 - 404*t + 141",
+    "-260*t**2 - 506*t + 207"
+  ],
+  "rate_family_identity": true
+}

@@ -1,0 +1,29 @@
+{
+  "panels": 12,
+  "valid": 12,
+  "rows": 26652,
+  "planned_orders": 240,
+  "executed_orders": 240,
+  "false_exclusions": 0,
+  "macro_joint": 0.035841052523544616,
+  "macro_separate": 0.006875726256205785,
+  "increment": 0.02896532626733883,
+  "marginal_increment": {
+    "arc_challenge": 0.01653156996587031,
+    "boolq": 0.04139908256880735,
+    "150M": 0.02306754095737094,
+    "750M": 0.03486311157730672
+  },
+  "final_exclusions": 7,
+  "half_or_earlier": 0,
+  "gates": {
+    "all_12_valid": true,
+    "zero_false_exclusions": true,
+    "macro_15_percent": false,
+    "increment_10_points": false,
+    "positive_marginals": true
+  },
+  "decision": "REVISE_OR_INCOMPLETE",
+  "scope": "Archived raw cloze correctness, no causal or deployment claim. Repeated orders are dependent. Exact rational strict joint exclusion only; no loss guard in certificate.",
+  "provenance_limit": "Pinned requests, IDs, labels, task hashes and continuation lengths align; ordered text not recoverable independently from predictions. Conditional on upstream mapping."
+}

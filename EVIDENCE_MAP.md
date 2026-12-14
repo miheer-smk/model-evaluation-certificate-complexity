@@ -1,0 +1,17 @@
+# Claim-to-evidence map (for manuscript authors)
+
+| Stage | Claim / role | Primary files | Status |
+|---|---|---|---|
+| Historical Stage17A/18B/20A, P1-N4–N7, S2–S4 | Motivation: presentation, scoring, correctness changes | history/public_snapshot/tree/paper1/docs/EVIDENCE.md and earlier pinned public branch | Development only; raw/gated and blinded inputs restricted |
+| S6 | Fixed presentation-budget DOVE variance analysis | history/s6_s7_development/dove_results.json and analyze_dove.py | Standard sampling identity, archived grids; source rights restrict raw input |
+| S7A–E | Negative fixed proxy pilot; direct 57/64 → 58/64; one gain, zero losses; selected one-view ratio 4.35215, best 1.63463, four-view 3.31104 | original local S9A ZIP includes S7 consolidated; replay/astra_s9a/replay.json | Development, no generalized claim |
+| S8/S9A | 36 archived panels, 62,586 rows, 12,178 gains, 3,671 regressions; all improving panels have losses | original S9A ZIP, pinned external repository, replay/astra_s9a/ | Descriptive reused observations; correctness not independently adjudicated; not controlled interventions |
+| S9C | 12 panels, 26,652 pairs, 240 orders, 0 observed false exclusions, 3.5841% vs 0.6876% label savings; 2.8965 pp incremental; 7/12 final exclusions | evidence/core/Paper1-S9C-Evidence-20261214-140944.zip and replay/s9c/summary.json | Both frozen practical thresholds failed; preserve failure |
+| S10A | Hindsight macro savings bounded 16.753878%–16.778293% | replay/s10a/certificates.json, verify_s10a.py | Hindsight only, not online |
+| S10B | Adaptive 5.9556%, balanced 3.5374%, gap-sorted 3.8995%, random 3.5841%; 960 shared replays | replay/s10b/panel_results.csv, replays.json, run_s10b.py | Exploratory; no new independent validation |
+| S10C | General fixed-cell DP, combined loss-variance guard, finite minimax example | replay/s10c/THEORY.md, verify.py, minimax.py | Exact within assumptions; 240 unchanged stopping points, no universal positive savings |
+| S11/Astra final | Exact 10.897365% fixed-queue hindsight interleaving; 12.251022% expectation upper bound under random within-cell queues | replay/astra_final/queues.json, online_bounds.json, saved_cuts.json, audit.py | Different information models; expectation not probability of passing |
+| Main theorem | Hindsight saves at least fraction tending to 2/7; online optimal expected saved labels Θ(1) under uniform locations; matching Θ(s) rate on specified family | reviews/SELF-EDIT_Paper1_Proofs(1).pdf pp.4–5; replay/astra_final/Mathematical_appendix.md, families.py | Constructed family, not all inputs; no unbounded total-cost ratio; needs human proof and priority review |
+| Approximation | Uniform last-queue strategy ≥ OPT/K expected saved cost for monotone certificates and fixed queues | proof appendix section G, replay/astra_final/last_cell.py | Elementary, priority uncertain; no cost-ratio approximation |
+
+Final numerical tables and proof dependencies reside in the original packages, not in this index. Do not round numbers for exact predicates. Source archive and generated row provenance remain separate. The full historical raw checkpoints are not necessary for the final theory argument. Original 15% and 10-point gates are not modified. The 240 orders are not independent trials. Scope: strict joint predicate and census charge if unresolved; separate loss-variance condition is not a regression rate guarantee. Four-cell full auxiliary census with fixed cell scores and stated sampling competitor, not all proxy estimators.

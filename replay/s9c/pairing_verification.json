@@ -1,0 +1,132 @@
+{
+  "panels_verified": 12,
+  "total_matched_rows": 26652,
+  "metadata_mismatches": 0,
+  "required_score_fields_present": true,
+  "prediction_outcomes_analyzed": 0,
+  "model_inference": 0,
+  "option_text_identity_verified": false,
+  "protocol_status": "DRAFT",
+  "panels": [
+    {
+      "size": "150M",
+      "seed": 2,
+      "task": "arc_challenge",
+      "old_step": 18750,
+      "new_step": 37500,
+      "matched_instances": 1172,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "150M",
+      "seed": 2,
+      "task": "boolq",
+      "old_step": 18750,
+      "new_step": 37500,
+      "matched_instances": 3270,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "150M",
+      "seed": 14,
+      "task": "arc_challenge",
+      "old_step": 18750,
+      "new_step": 37500,
+      "matched_instances": 1172,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "150M",
+      "seed": 14,
+      "task": "boolq",
+      "old_step": 18750,
+      "new_step": 37500,
+      "matched_instances": 3270,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "150M",
+      "seed": 15,
+      "task": "arc_challenge",
+      "old_step": 18750,
+      "new_step": 37500,
+      "matched_instances": 1172,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "150M",
+      "seed": 15,
+      "task": "boolq",
+      "old_step": 18750,
+      "new_step": 37500,
+      "matched_instances": 3270,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "750M",
+      "seed": 2,
+      "task": "arc_challenge",
+      "old_step": 13750,
+      "new_step": 27500,
+      "matched_instances": 1172,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "750M",
+      "seed": 2,
+      "task": "boolq",
+      "old_step": 13750,
+      "new_step": 27500,
+      "matched_instances": 3270,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "750M",
+      "seed": 14,
+      "task": "arc_challenge",
+      "old_step": 13750,
+      "new_step": 27500,
+      "matched_instances": 1172,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "750M",
+      "seed": 14,
+      "task": "boolq",
+      "old_step": 13750,
+      "new_step": 27500,
+      "matched_instances": 3270,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "750M",
+      "seed": 15,
+      "task": "arc_challenge",
+      "old_step": 13750,
+      "new_step": 27500,
+      "matched_instances": 1172,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    },
+    {
+      "size": "750M",
+      "seed": 15,
+      "task": "boolq",
+      "old_step": 13750,
+      "new_step": 27500,
+      "matched_instances": 3270,
+      "metadata_mismatches": 0,
+      "required_fields_present": true
+    }
+  ]
+}

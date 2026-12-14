@@ -1,0 +1,38 @@
+﻿ID,Reference,URL
+1,SELF-EDIT · Pinned public tree and historical runners,https://github.com/miheer-smk/Self-Edit/tree/345011aad1e84c73dad27b5898f370975369bc38
+2,"RikiyaT · Weight-space programming, primary project article",https://rikiyat.github.io/blog/weight-space-programming/
+3,Steering Out of the Loop · Weight-space programming and reasoning · arXiv 2611.38097,https://arxiv.org/abs/2611.38097
+4,DOVE · Large-scale multi-dimensional predictions · Findings of ACL 2025,https://aclanthology.org/2025.findings-acl.611/
+5,Yuan & Yuan · Rotation Is Not Enough · arXiv 2611.40896,https://arxiv.org/abs/2611.40896
+6,"Nowak et al. · ABCD, All Biases Come Disguised · ICML 2026",https://proceedings.mlr.press/v306/nowak26a.html
+7,Zheng et al. · Large Language Models Are Not Robust Multiple Choice Selectors · ICLR 2024,https://arxiv.org/abs/2309.03882
+8,SCOPE · Stochastic and Counterbiased Option Placement · arXiv 2507.18182,https://arxiv.org/abs/2507.18182
+9,Guided Permutation Scoring · Findings of EMNLP 2026,https://aclanthology.org/2026.findings-emnlp.1290/
+10,"Polo et al. · Efficient multi-prompt evaluation of LLMs, PromptEval · arXiv 2405.17202",https://arxiv.org/abs/2405.17202
+11,The Evaluation Scaling Law · EMNLP 2026,https://aclanthology.org/2026.emnlp-main.62/
+12,Brittlebench · Quantifying LLM robustness via prompt sensitivity · arXiv 2603.13285,https://arxiv.org/abs/2603.13285
+13,On the Worst Prompt Performance of Large Language Models · arXiv 2406.10248,https://arxiv.org/abs/2406.10248
+14,"Ok et al. · One Bias Score, Two Factors · arXiv 2610.20993",https://arxiv.org/abs/2610.20993
+15,Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs · EMNLP 2025,https://aclanthology.org/2025.emnlp-main.1006/
+16,My Answer is C · First-token probabilities and text answers · arXiv 2402.14499,https://arxiv.org/abs/2402.14499
+17,Answer Matching Outperforms Multiple Choice for Language Model Evaluation · arXiv 2507.02856,https://arxiv.org/abs/2507.02856
+18,Hanna & Feng · Accuracy and Order Sensitivity Diverge Under Label-Free Strategies · arXiv 2608.11947,https://arxiv.org/abs/2608.11947
+19,"Sunaryono · BRIDGE, an acceptance gate to block false improvements · arXiv 2610.29515",https://arxiv.org/abs/2610.29515
+20,"Zhang, Wu & Qian · Certifying Model Upgrades with Slice-Wise Non-Regression · arXiv 2609.13714",https://arxiv.org/abs/2609.13714
+21,Angelopoulos et al. · Learn then Test · arXiv 2110.01052,https://arxiv.org/abs/2110.01052
+22,Chen & Li · When the Winner’s Curse Protects · arXiv 2611.41071,https://arxiv.org/abs/2611.41071
+23,MUSCLE · A Model Update Strategy for Compatible LLM Evolution · Findings of EMNLP 2024,https://aclanthology.org/2024.findings-emnlp.430/
+24,Sheng & Lu · No Universal Signal Predicts Sample-Level LLM Regression · arXiv 2608.13607,https://arxiv.org/abs/2608.13607
+25,Should We Really Edit Language Models? · NeurIPS 2024,https://proceedings.neurips.cc/paper_files/paper/2024/hash/370fa2e691f57eb319bc263a07dad4a5-Abstract.html
+26,The Mirage of Model Editing · Revisiting Evaluation in the Wild · ACL 2025,https://aclanthology.org/2025.acl-long.745/
+27,Are We Evaluating the Edit Locality of LLM Model Editing Properly? · arXiv 2601.17343,https://arxiv.org/abs/2601.17343
+28,Beyond Update Counts · A Control Map for Evaluating Test-Time Model Updates · arXiv 2610.36109,https://arxiv.org/abs/2610.36109
+29,Angelopoulos et al. · Prediction-Powered Inference · arXiv 2301.09633,https://arxiv.org/abs/2301.09633
+30,"Angelopoulos et al. · PPI++, Efficient Prediction-Powered Inference · arXiv 2311.01453",https://arxiv.org/abs/2311.01453
+31,Efficient Inference for Noisy LLM-as-a-Judge Evaluation · ICML 2026,https://proceedings.mlr.press/v306/chen26cq.html
+32,Statistically Reliable LLM-Based Ranking Evaluation via Prediction-Powered Inference,https://arxiv.org/abs/2606.05308
+33,ACL 2027 · Main conference call,https://2027.aclweb.org/calls/main/
+34,ICML 2027 · Call for papers,https://icml.cc/Conferences/2027/CallForPapers
+35,ICLR 2027 · Call for papers,https://iclr.cc/Conferences/2027/CallForPapers
+36,Transactions on Machine Learning Research · Journal and current notices,https://jmlr.org/tmlr/
+37,"NeurIPS 2026 · Evaluations & Datasets call, historical scope",https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets

@@ -1,0 +1,86 @@
+[
+  {
+    "size": "150M",
+    "seed": 2,
+    "role": "midpoint",
+    "step": 18750,
+    "member": "dclm-baseline/150M/seed-2/step-18750.tar.gz"
+  },
+  {
+    "size": "150M",
+    "seed": 2,
+    "role": "final",
+    "step": 37500,
+    "member": "dclm-baseline/150M/seed-2/step-37500.tar.gz"
+  },
+  {
+    "size": "150M",
+    "seed": 14,
+    "role": "midpoint",
+    "step": 18750,
+    "member": "dclm-baseline/150M/seed-14/step-18750.tar.gz"
+  },
+  {
+    "size": "150M",
+    "seed": 14,
+    "role": "final",
+    "step": 37500,
+    "member": "dclm-baseline/150M/seed-14/step-37500.tar.gz"
+  },
+  {
+    "size": "150M",
+    "seed": 15,
+    "role": "midpoint",
+    "step": 18750,
+    "member": "dclm-baseline/150M/seed-15/step-18750.tar.gz"
+  },
+  {
+    "size": "150M",
+    "seed": 15,
+    "role": "final",
+    "step": 37500,
+    "member": "dclm-baseline/150M/seed-15/step-37500.tar.gz"
+  },
+  {
+    "size": "750M",
+    "seed": 2,
+    "role": "midpoint",
+    "step": 13750,
+    "member": "dclm-baseline/750M/seed-2/step-13750.tar.gz"
+  },
+  {
+    "size": "750M",
+    "seed": 2,
+    "role": "final",
+    "step": 27500,
+    "member": "dclm-baseline/750M/seed-2/step-27500.tar.gz"
+  },
+  {
+    "size": "750M",
+    "seed": 14,
+    "role": "midpoint",
+    "step": 13750,
+    "member": "dclm-baseline/750M/seed-14/step-13750.tar.gz"
+  },
+  {
+    "size": "750M",
+    "seed": 14,
+    "role": "final",
+    "step": 27500,
+    "member": "dclm-baseline/750M/seed-14/step-27500.tar.gz"
+  },
+  {
+    "size": "750M",
+    "seed": 15,
+    "role": "midpoint",
+    "step": 13750,
+    "member": "dclm-baseline/750M/seed-15/step-13750.tar.gz"
+  },
+  {
+    "size": "750M",
+    "seed": 15,
+    "role": "final",
+    "step": 27500,
+    "member": "dclm-baseline/750M/seed-15/step-27500.tar.gz"
+  }
+]

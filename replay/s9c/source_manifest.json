@@ -1,0 +1,7 @@
+{
+    "Dataset":  "allenai/DataDecide-eval-instances",
+    "Revision":  "23f3b2e186ca6c39026e3efa00e4af397680c075",
+    "Source":  "https://huggingface.co/datasets/allenai/DataDecide-eval-instances/resolve/23f3b2e186ca6c39026e3efa00e4af397680c075/models/dclm-baseline.tar.gz",
+    "SHA256":  "772D4CF75F058820E01809E1221CB7B710665A742309F8E66C70C072B7FCD87E",
+    "Bytes":  5117565111
+}

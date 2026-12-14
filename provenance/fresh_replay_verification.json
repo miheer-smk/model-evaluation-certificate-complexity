@@ -1,0 +1,27 @@
+{
+  "families": {
+    "exit": 0,
+    "byte_identical": true,
+    "sha256": "4aa4ef2aad43da3dbe4bc2db00fe36ecc40b4ac51715435e2a85193e8188ead3"
+  },
+  "online": {
+    "exit": 0,
+    "byte_identical": true,
+    "sha256": "39be30d222e38b3d921a925e5b5b1e7fd7babb9ffbf16f02141a8342772402ff"
+  },
+  "last_cell": {
+    "exit": 0,
+    "byte_identical": true,
+    "sha256": "c35d6910e69de5f83d82c8a6f22850ae5f387b0eea1c79ffde81d1437e7678ef"
+  },
+  "audit": {
+    "exit": 0,
+    "byte_identical": true,
+    "sha256": "c17aa70487a3062483cf9b71d9b9b5c4ea3f05c7df3e5e24c9e4e36eaa0956db"
+  },
+  "queues": {
+    "exit": 0,
+    "byte_identical": true,
+    "sha256": "02e1015f00d3a534014427905cd25d9379444bebdf63db03fc7e9fa2ec47f847"
+  }
+}

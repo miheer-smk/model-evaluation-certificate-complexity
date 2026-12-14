@@ -1,0 +1,1 @@
+PASS rational checks for both stopping rules in 720 orders, 33/36 final exclusions

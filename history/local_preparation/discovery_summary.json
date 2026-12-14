@@ -1,0 +1,14 @@
+{
+  "selected_seeds": [
+    2,
+    14,
+    15
+  ],
+  "selected_checkpoint_archives": 12,
+  "expected_comparison_panels": 12,
+  "task_filename_coverage_pass": true,
+  "prediction_outcomes_analyzed": 0,
+  "model_inference": 0,
+  "weight_modifications": 0,
+  "protocol_status": "DRAFT"
+}
